@@ -1,0 +1,184 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Lokr reel 01: Sunday drill</title>
+<!-- 1080x1920. window.seek(t) draws the frame at t seconds. render.mjs captures it; open index.html#12.5 to preview one moment. -->
+<link rel="stylesheet" href="../lokr.css"><style>
+@font-face{font-family:B;font-weight:500;src:url(../../Lokr-Landing/public/fonts/Bricolage-Medium.woff2)}
+@font-face{font-family:B;font-weight:600 700;src:url(../../Lokr-Landing/public/fonts/Bricolage-SemiBold.woff2)}
+@font-face{font-family:B;font-weight:800 900;src:url(../../Lokr-Landing/public/fonts/Bricolage-ExtraBold.woff2)}
+@font-face{font-family:Bagel;src:url(../../Lokr-Landing/public/fonts/BagelFatOne.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:B;font-weight:500;color:#1f1410;background:#fbf6ee}
+.scene{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.cork{background:radial-gradient(circle at 16px 20px,#e8dbc3 3px,transparent 3.5px) 0 0/72px 72px,radial-gradient(circle at 52px 50px,#efe4cf 3.5px,transparent 4px) 0 0/72px 72px,#fbf6ee}
+.abs{position:absolute}
+.cap{position:absolute;left:70px;right:70px;top:240px;text-align:center;font-family:Bagel;font-size:104px;line-height:1.02;letter-spacing:-.01em}
+.or{color:#ff5c35}
+/* phone: children are laid out in the app's own dp units, 390 wide */
+.phone{position:absolute;left:78px;top:560px;width:924px;height:1700px;border-radius:92px;background:#1f1410;padding:18px;box-shadow:0 50px 90px -30px rgba(58,42,24,.5)}
+.screen{position:relative;width:888px;height:1664px;border-radius:76px;overflow:hidden;background:#faf6f0}
+.dp{position:absolute;left:0;top:0;width:390px;height:731px;transform:scale(2.277);transform-origin:0 0;color:#2d231e}
+.status{height:34px;padding:12px 26px 0;display:flex;justify-content:space-between;font-size:13px;font-weight:700}
+.row{display:flex;align-items:center}
+.card{background:#fff;border-radius:24px;padding:18px}
+.tag{padding:5px 12px;border-radius:14px;font-size:13px;font-weight:700;line-height:17px;background:#e6f7f5;color:#00796b}
+.meta{flex:1;font-size:13px;line-height:18px;color:#6e5d53;white-space:nowrap}
+.dots{width:20px;height:20px;fill:#a08f83}
+.ntext{font-size:20px;line-height:28px;font-weight:600;margin-top:14px}
+.act{gap:6px;font-size:14px;font-weight:700;color:#6e5d53}
+.act svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sheet{position:absolute;left:0;right:0;background:#fbf6ee;border-radius:28px 28px 0 0;padding:14px 16px}
+.dim{position:absolute;inset:0;background:rgba(45,35,30,.5)}
+.caret{display:inline-block;width:2px;height:1.05em;background:#ff5c35;vertical-align:-.18em;margin-left:1px}
+.kb{position:absolute;left:0;right:0;height:330px;background:#e9e1d5;padding:10px 4px}
+.kb div{display:flex;justify-content:center;gap:5px;margin-bottom:9px}
+.kb i{font-style:normal;width:33px;height:42px;border-radius:7px;background:#fff;display:grid;place-items:center;font-size:18px;color:#2d231e}
+.reply{display:flex;gap:12px;padding:18px 4px 0}
+.ex{position:absolute;left:0;right:0;top:458px;text-align:center;font-size:25px;font-weight:600;color:#7a6a5e}
+</style></head><body><div id="stage">
+
+<!-- 1. the drill -->
+<div class="scene" id="s1" style="background:#ffd23f">
+  <div class="abs" id="wall" style="inset:0">
+    <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+      <g stroke="#f0bf23" stroke-width="8"><path d="M0 760H1080M0 1000H1080M0 1240H1080M180 520V760M620 520V760M940 520V760M400 760V1000M800 760V1000M180 1000V1240M620 1000V1240M940 1000V1240"/></g>
+      <g id="crack" fill="none" stroke="#1f1410" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"><path d="M880 720l-60-50 14-52-70-26M880 760l-90 24-26 62-60 8M940 690l30-66 60-12M900 800l22 78-30 60"/></g>
+      <path d="M836 660l52 22 50-34 14 60 60 28-44 42 12 62-60-10-44 44-26-58-62-4 32-50z" fill="#1f1410"/>
+    </svg>
+    <svg class="abs" id="bit" style="left:430px;top:640px" width="500" height="180" viewBox="0 0 500 180">
+      <path d="M10 90l80-34h400v68H90z" fill="#bcc0c9" stroke="#1f1410" stroke-width="13" stroke-linejoin="round"/>
+      <g id="flute" stroke="#1f1410" stroke-width="13"></g>
+    </svg>
+    <div class="abs" id="drrr" style="left:60px;top:800px;font:170px/1 Bagel;color:#ff5c35;-webkit-text-stroke:14px #1f1410;paint-order:stroke fill;white-space:nowrap">DRRRRRRR</div>
+  </div>
+  <div class="cap" id="hook" style="font-size:150px;top:230px;line-height:.95">7:02 AM.<br>SUNDAY.</div>
+  <div class="abs" id="sleeper" style="left:220px;top:1010px;width:640px"></div>
+  <svg class="abs" id="bed" style="left:0;top:1450px" width="1080" height="480" viewBox="0 0 1080 480">
+    <path d="M-20 110q140-90 270-40t280-10 290 10 290 0v430H-20z" fill="#ff5c35" stroke="#1f1410" stroke-width="16"/>
+    <g fill="#ffeae5"><circle cx="150" cy="210" r="22"/><circle cx="380" cy="190" r="22"/><circle cx="620" cy="200" r="22"/><circle cx="860" cy="190" r="22"/><circle cx="260" cy="320" r="22"/><circle cx="500" cy="310" r="22"/><circle cx="740" cy="315" r="22"/><circle cx="970" cy="310" r="22"/></g>
+  </svg>
+</div>
+
+<!-- 2. the society group -->
+<div class="scene" id="s2" style="background:#d9e4ec">
+  <div class="cap" id="c2a">Ask the<br>society group?</div>
+  <div class="cap" id="c2b"><span id="n214" style="color:#d9381e;display:inline-block">214 people</span><br>will know it’s you.</div>
+  <div class="phone" id="ph2"><div class="screen" style="background:#eef1f4"><div class="dp">
+    <div style="background:#2f4858;color:#fff;padding-bottom:12px"><div class="status"><span>7:03</span><span>82%</span></div>
+      <div class="row" style="padding:12px 18px 0;gap:12px"><div style="width:44px;height:44px;border-radius:50%;background:#ffd23f;display:grid;place-items:center"><svg width="24" height="24" fill="none" stroke="#1f1410" stroke-width="2.2"><path d="M4 21V5l8-3 8 3v16M2 21h20M9 8h.1M15 8h.1M9 12h.1M15 12h.1M10 21v-5h4v5" stroke-linecap="round"/></svg></div>
+      <div><div style="font-size:18px;font-weight:700">Society Residents</div><div id="mem" style="font-size:14px;opacity:.9;transform-origin:0 0">214 members</div></div></div></div>
+    <div style="padding:16px 14px;font-size:16px;line-height:22px">
+      <div style="background:#fff;border-radius:4px 16px 16px 16px;padding:9px 13px;width:290px"><b style="font-size:13px;color:#1d6fb8">Secretary, B-Wing</b><br>Kindly maintain decorum in this group.</div>
+      <div style="background:#fff;border-radius:4px 16px 16px 16px;padding:9px 13px;width:230px;margin-top:10px"><b style="font-size:13px;color:#6d3fc0">Flat 302</b><br>Good morning all 🙏</div>
+    </div>
+    <div class="abs" style="left:10px;right:10px;top:318px;display:flex;gap:8px;align-items:flex-end"><div id="gin" style="flex:1;background:#fff;border-radius:24px;padding:13px 18px;font-size:19px;line-height:26px;min-height:52px"></div><div style="width:50px;height:50px;border-radius:50%;background:#2f4858;display:grid;place-items:center"><svg width="22" height="22" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"><path d="M20 2L10 12M20 2l-6 18-4-8-8-4z"/></svg></div></div>
+    <div class="kb" style="top:408px"></div>
+  </div></div></div>
+</div>
+
+<!-- 3. mascot -->
+<div class="scene" id="s3" style="background:#ff5c35"><div class="cap" id="c3" style="font-size:150px;top:330px;line-height:.98">Say it<br>on Lokr.</div><div class="abs" id="m3" style="left:140px;top:760px;width:800px"></div></div>
+
+<!-- 4. app: composer, feed, thread -->
+<div class="scene cork" id="s4">
+  <div class="cap" id="c4a">No name.</div><div class="cap" id="c4b">No name.<br><span class="or">No profile.</span></div>
+  <div class="cap" id="c4c">Anyone within<br><span class="or">15 km</span> can read it.</div><div class="cap" id="c4d">And reply.</div><div class="cap" id="c4e">Mystery solved.<br><span class="or">Sort of.</span></div>
+  <div class="ex" id="ex">Example notes</div>
+  <div class="phone" id="ph4"><div class="screen"><div class="dp">
+    <div class="status"><span>7:04</span><span>81%</span></div>
+    <div class="row" style="padding:12px 20px 16px;align-items:flex-start;justify-content:space-between"><div><div style="font-size:16px;font-weight:600;color:#8e827a">Good morning</div><div style="font-size:32px;line-height:40px;font-weight:900;color:#1e1c1a">Corkboard</div></div>
+      <div class="row" style="gap:8px;margin-top:8px" id="hbtn"></div></div>
+    <div class="row" style="margin:0 20px 16px;background:#fff;border:1px solid #efe7da;border-radius:14px;padding:11px 14px;gap:10px;font-size:14px;color:#a39487"><svg width="18" height="18" fill="none" stroke="#9e8e81" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M16 16l-3.5-3.5" stroke-linecap="round"/></svg>Search conversations nearby...</div>
+    <div style="position:relative;height:520px;overflow:hidden"><div id="feed" style="position:absolute;left:0;right:0;top:0">
+      <div class="card" id="mine" style="margin:0 16px 12px"></div>
+      <div class="card" style="margin:0 16px 12px"><div class="row" style="gap:10px"><span class="tag" style="background:#eef0f3;color:#46505e">#confession</span><span class="meta">Within 2 km · 1h ago</span><svg class="dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div><div class="ntext">I tell everyone I cook. It’s the dabba service.</div></div>
+    </div></div>
+    <div class="abs" id="comp" style="inset:0"><div class="dim" id="cdim"></div><div class="sheet" id="csheet" style="top:44px;height:760px">
+      <div class="row" style="margin-bottom:14px"><span style="flex:1;font-size:15px;font-weight:600;color:#6e5d53;padding-left:4px">Cancel</span><span style="font-size:17px;font-weight:700">New note</span><span style="flex:1;display:flex;justify-content:flex-end"><span id="post" style="height:40px;padding:0 20px;border-radius:20px;background:#ff5c35;color:#fff;font-size:15px;font-weight:700;line-height:40px">Post</span></span></div>
+      <div class="card"><div style="font-size:13px;line-height:18px;color:#6e5d53" id="anon">Anonymous · Gone in 24 hours</div><div id="ctext" style="font-size:22px;line-height:30px;font-weight:600;min-height:124px;margin-top:8px;padding-top:6px"></div><div id="cnt" style="text-align:right;font-size:11px;color:#6e5d53"></div></div>
+      <div class="row" style="gap:8px;padding:12px 0"><span style="height:40px;border-radius:20px;padding:0 14px;line-height:40px;font-size:15px;font-weight:700;background:#e6f7f5;color:#00796b">#rant</span></div>
+      <div class="kb" style="top:350px"></div></div></div>
+    <div class="abs" id="thr" style="inset:0"><div class="dim" id="tdim"></div><div class="sheet" id="tsheet" style="top:40px;height:700px;padding:0;border-radius:24px 24px 0 0;overflow:hidden">
+      <div style="text-align:center;padding:10px 0 14px;position:relative;z-index:2;background:#fbf6ee"><div style="width:40px;height:4px;border-radius:2px;background:rgba(45,35,30,.2);margin:0 auto 12px"></div><b style="font-size:17px" id="rc"></b></div>
+      <div id="tscroll" style="padding:0 16px"><div class="card" id="tnote"></div><div id="r1"></div><div id="r2"></div></div></div></div>
+  </div></div></div>
+  <div class="abs" id="tap" style="width:120px;height:120px;border-radius:50%;background:rgba(31,20,16,.28);left:0;top:0"></div>
+</div>
+
+<!-- 5. 24 hours -->
+<div class="scene cork" id="s5">
+  <div class="cap" id="c5a">After 24 hours?</div><div class="cap or" id="c5b">Wiped.</div>
+  <div class="abs" id="hrs" style="left:0;right:0;top:470px;text-align:center;font:250px/1 Bagel"></div>
+  <div class="abs" id="bigwrap" style="left:78px;top:800px;width:924px;height:446px">
+    <div class="abs" style="inset:0;border:7px dashed #d8c9b1;border-radius:62px;display:grid;place-items:center;font:84px Bagel;color:#8e7c66">Text deleted.</div>
+    <div class="abs" id="bigclip" style="inset:0"><div class="card" id="big" style="width:390px;height:188px;transform:scale(2.37);transform-origin:0 0;box-shadow:0 10px 24px -12px rgba(58,42,24,.35)"></div></div>
+    <div class="abs" id="edge" style="top:-40px;bottom:-40px;width:26px;border-radius:13px;background:#ff5c35"></div>
+  </div>
+  <div class="abs" id="m5" style="left:330px;top:1290px;width:420px"></div>
+</div>
+
+<!-- 6. end card -->
+<div class="scene" id="s6"><div id="end"></div></div>
+</div>
+<script src="../lokr.js"></script><script>
+window.DUR=26.5;
+const $=id=>document.getElementById(id);
+const HEART='<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>',
+ DOTS='<svg class="dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>';
+const GROUP='Who is drilling at 7 am on a SUNDAY??',NOTE='To whoever drills at 7 am on Sundays: why.';
+const heart=(n,red,s=22)=>`<span class="row act" style="${red?'color:#e63946':''}"><svg viewBox="0 0 24 24" style="width:${s}px;height:${s}px;${red?'fill:#e63946':''}">${HEART}</svg>${n}</span>`;
+const note=(when,likes,replies,big)=>`<div class="row" style="gap:10px"><span class="tag">#rant</span><span class="meta">You · Under 1 km away · ${when}</span>${DOTS}</div><div class="ntext" ${big?'style="font-size:23px;line-height:31px;font-weight:700;margin-top:16px"':''}>${NOTE}</div><div class="row" style="gap:22px;margin-top:14px">${heart(likes,likes>0&&false)}${big?'':`<span class="row act"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>${replies}</span><span style="flex:1"></span><span class="act"><svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></span>`}</div>`;
+const reply=(txt,likes)=>`<div class="reply"><div style="flex:1"><div class="row" style="gap:8px"><b style="font-size:14px">Anonymous</b><span class="meta">just now</span></div><div style="font-size:16px;line-height:23px">${txt}</div><div class="row" style="gap:16px;margin-top:6px;font-size:13px;font-weight:700;color:#6e5d53">Reply ${DOTS}</div></div><div style="text-align:center">${heart('',false,18)}<div style="font-size:13px;font-weight:600;color:#6e5d53">${likes}</div></div></div>`;
+// Mascot traced from public/lokr-mascot-high-res.png. lid 0 open..1 shut, (ex,ey) pupil offset, arm = wave angle
+const mascot=({lid=0,ex=0,ey=0,arm=0,pop=1})=>{const K='#2a2522',eye=x=>`<circle cx="${x}" cy="500" r="127" fill="${K}"/><g><ellipse cx="${x}" cy="500" rx="${82*pop}" ry="${Math.max(5,82*pop*(1-lid))}" fill="#fff"/>${lid<.7?`<ellipse cx="${x+ex}" cy="${500+ey}" rx="55" ry="${55*(1-lid)}" fill="${K}"/><circle cx="${x+ex+22}" cy="${500+ey-22*(1-lid)}" r="${18*(1-lid)}" fill="#fff"/><circle cx="${x+ex-20}" cy="${500+ey+20*(1-lid)}" r="${8*(1-lid)}" fill="#fff"/>`:''}</g>`;
+ return `<svg viewBox="90 120 850 800" style="display:block;overflow:visible"><path d="M322 300C350 125 650 125 678 300" fill="none" stroke="${K}" stroke-width="75"/><path d="M322 300C350 125 650 125 678 300" fill="none" stroke="#bcc0c9" stroke-width="30"/><g transform="rotate(${arm} 840 500)"><path d="M835 505C880 455 890 440 870 420" fill="none" stroke="${K}" stroke-width="46" stroke-linecap="round"/></g><circle cx="165" cy="596" r="50" fill="${K}"/><rect x="270" y="780" width="130" height="125" rx="42" fill="${K}"/><rect x="600" y="780" width="130" height="125" rx="42" fill="${K}"/><rect x="143" y="262" width="714" height="616" rx="262" fill="${K}"/><rect x="218" y="338" width="564" height="464" rx="182" fill="#ff5c35"/><ellipse cx="230" cy="620" rx="40" ry="25" fill="#ff8b73"/><ellipse cx="770" cy="620" rx="40" ry="25" fill="#ff8b73"/>${eye(360)}${eye(640)}<circle cx="500" cy="610" r="50" fill="${K}"/><path d="M482 650h36l17 92q0 10-10 10h-50q-10 0-10-10z" fill="${K}"/></svg>`};
+const face=(id,o)=>$(id).innerHTML=mascot(o), show=(id,on)=>$(id).style.visibility=on?'inherit':'hidden', tf=(id,s)=>$(id).style.transform=s;
+const cap=(id,t,a,b)=>{const e=$(id);e.style.visibility=t>=a&&t<b?'inherit':'hidden';e.style.transform=`scale(${.8+.2*back(P(t,a,a+.22))})`};
+const blink=(t,...at)=>Math.max(0,...at.map(a=>1-Math.abs(t-a-.07)/.07));
+const typed=(s,n)=>s.slice(0,Math.round(n));
+document.querySelectorAll('.kb').forEach(k=>k.innerHTML=['qwertyuiop','asdfghjkl','zxcvbnm'].map(r=>'<div>'+[...r].map(c=>`<i>${c}</i>`).join('')+'</div>').join('')+'<div><i style="width:200px;background:#fff"></i></div>');
+$('hbtn').innerHTML=['<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/>','<circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/>','<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>'].map(p=>`<span style="width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1e1c1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg></span>`).join('');
+// scene starts; audio.py uses the same times
+const T=[0,2.5,7.2,8.9,19.7,22.6,26.5];
+window.seek=t=>{
+ ['s1','s2','s3','s4','s5','s6'].forEach((s,i)=>$(s).style.visibility=t>=T[i]&&(t<T[i+1]||i==5)?'visible':'hidden');
+ const f=Math.round(t*30),j=n=>Math.sin(f*n*12.9898)*10; // deterministic jitter
+ if(t<T[1]){
+  const push=out(P(t,-.25,.5)); tf('wall',`translate(${j(1)}px,${j(2)}px)`); tf('bit',`translate(${(1-push)*380+j(3)}px,${j(4)}px)`);
+  $('flute').innerHTML=[0,1,2,3,4,5].map(i=>{const x=110+((i*70-f*26)%420+420)%420;return `<path d="M${x} 58l-34 64"/>`}).join('');
+  tf('drrr',`translate(${j(5)*1.4}px,${j(6)*1.4}px) rotate(${-5+j(7)*.15}deg) scale(${1+.03*(f%2)})`);
+  const w=P(t,.42,.55); face('sleeper',{lid:1-w,pop:1+.16*back(P(t,.42,.7)),ex:26*io(P(t,1.2,1.4)),ey:-30*io(P(t,1.2,1.4))});
+  tf('sleeper',`translate(${j(8)*.5}px,${-70*back(P(t,.42,.65))+j(9)*.5}px)`); tf('bed',`translateY(${j(10)*.4}px)`); tf('hook',`translate(${j(11)*.3}px,${j(12)*.3}px)`);
+ }else if(t<T[2]){
+  cap('c2a',t,2.5,4.3);cap('c2b',t,4.3,9);
+  const n=t<5.95?GROUP.length*P(t,2.75,4.25):GROUP.length*(1-P(t,5.95,6.85));
+  $('gin').innerHTML=(typed(GROUP,n)||(t<3||t>6.8?'<span style="color:#9aa4ab">Message</span>':''))+(f%16<9?'<span class="caret"></span>':'');
+  const z=back(P(t,4.5,4.85))*(1-P(t,5.8,6)); tf('mem',`scale(${1+.75*z})`);$('mem').style.color=z>.1?'#ffd23f':'#fff';$('mem').style.fontWeight=z>.1?800:500;
+  tf('ph2',`translateY(${(1-out(P(t,2.5,2.85)))*300}px) rotate(${j(2)*.03}deg)`);
+ }else if(t<T[3]){
+  cap('c3',t,7.2,99);tf('m3',`translateY(${(1-back(P(t,7.2,7.6)))*900}px) rotate(${Math.sin(t*9)*2}deg)`);face('m3',{lid:blink(t,7.95),arm:Math.sin(t*16)*16});
+ }else if(t<T[4]){
+  cap('c4a',t,9.2,10);cap('c4b',t,10,11.7);cap('c4c',t,11.9,14.6);cap("c4d",t,14.6,17.7);cap("c4e",t,17.7,99);show('ex',t>11.9);
+  const c=out(P(t,8.9,9.2))*(1-P(t,11.5,11.75));show('comp',t<11.75);tf('csheet',`translateY(${(1-c)*720}px)`);$('cdim').style.opacity=c;
+  const s=typed(NOTE,NOTE.length*P(t,9.2,11));$('ctext').innerHTML=(s||'<span style="color:#a08f83">What’s on your mind?</span>')+(f%16<9?'<span class="caret"></span>':'');$('cnt').textContent=s.length+'/300';
+  const pr=P(t,11.25,11.35)*(1-P(t,11.4,11.5));tf('post',`scale(${1-.1*pr})`);
+  const land=back(P(t,11.7,12.1)),like=Math.round(38*io(P(t,12.5,14.6))),rep=t<13.6?0:t<14.1?1:2;
+  $('mine').innerHTML=note('just now',like,rep);tf('mine',`translateY(${(1-land)*-190}px) scale(${.9+.1*land})`);$('mine').style.opacity=P(t,11.65,11.75);tf('feed',`translateY(0)`);
+  const o=out(P(t,14.75,15.1));show('thr',t>14.75);tf('tsheet',`translateY(${(1-o)*700}px)`);$('tdim').style.opacity=o;
+  $('rc').textContent=t<15.5?'Replies':t<17?'1 reply':'2 replies';$('tnote').innerHTML=note('just now',38+Math.floor(P(t,15,19.5)*9),2,1);
+  const r1=back(P(t,15.5,15.8)),r2=back(P(t,17,17.3));
+  $('r1').innerHTML=reply('Not me. I’m also suffering.',12);$('r1').style.cssText=`opacity:${P(t,15.5,15.6)};transform:translateY(${(1-r1)*40}px)`;
+  $('r2').innerHTML=`<div style="background:#fff;border:2px solid #ff5c35;border-radius:20px;margin-top:16px;padding:0 12px 14px">${reply('It’s me. Sorry. The shelf is still crooked.',Math.round(61*io(P(t,17.5,19.4)))).replaceAll('16px;line-height:23px','20px;line-height:27px;font-weight:700')}</div>`;$('r2').style.cssText=`opacity:${P(t,17,17.1)};transform:scale(${.85+.15*r2})`;
+  tf('tscroll',`translateY(${-125*io(P(t,16.6,17))}px)`);
+  tf('ph4',`scale(${1+.07*io(P(t,17,17.4))})`);$('ph4').style.transformOrigin='50% 40%';
+  const tp=(x,y,a)=>{show('tap',t>a-.15&&t<a+.25);tf('tap',`translate(${x-60}px,${y-60}px) scale(${1.4-.5*P(t,a-.15,a)+.6*P(t,a,a+.25)})`);$('tap').style.opacity=1-P(t,a+.05,a+.25)};
+  t<13?tp(885,755,11.3):tp(250,1290,14.65);
+ }else if(t<T[5]){
+  cap('c5a',t,19.7,21.5);cap('c5b',t,21.5,99);const h=Math.round(24*io(P(t,19.8,21.4)));$('hrs').textContent=h+'h';
+  $('big').innerHTML=note(h<1?'just now':h+'h ago',47,2);const w=io(P(t,21.4,21.75));$('bigclip').style.clipPath=`inset(-60px -60px -60px ${w*100}%)`;show('edge',w>0&&w<1);$('edge').style.left=w*100+'%';
+  face('m5',{ex:-26+52*w,ey:-34,lid:blink(t,20.4,22.1)});tf('m5',`translateY(${(1-back(P(t,19.8,20.2)))*600}px)`);
+ }else{
+  endCard($('end'),t-22.6,{say:.9,stay:1.75});
+ }
+};
+document.fonts.ready.then(()=>seek(+location.hash.slice(1)||0));
+</script></body></html>

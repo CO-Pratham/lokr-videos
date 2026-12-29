@@ -1,0 +1,12 @@
+@font-face{font-family:B;font-weight:500;src:url(../Lokr-Landing/public/fonts/Bricolage-Medium.woff2)}
+@font-face{font-family:B;font-weight:600 700;src:url(../Lokr-Landing/public/fonts/Bricolage-SemiBold.woff2)}
+@font-face{font-family:B;font-weight:800 900;src:url(../Lokr-Landing/public/fonts/Bricolage-ExtraBold.woff2)}
+@font-face{font-family:Bagel;src:url(../Lokr-Landing/public/fonts/BagelFatOne.woff2)}
+/* End card: the landing page hero (Hero.jsx + .splash in index.css) at 1080x1920 */
+.end{position:absolute;inset:0;overflow:hidden;color:#1f1410;font-family:B;text-align:center;background:radial-gradient(circle at 16px 20px,#efe3cd 3.5px,transparent 4px) 0 0/72px 72px,radial-gradient(circle at 52px 50px,#f3e9d6 3.5px,transparent 4px) 0 0/72px 72px,#fbf6ee}
+.end>*{position:absolute}
+.end .pp{width:400px;height:400px;border-radius:14px}
+.end .mid{left:0;right:0}
+.end .btn{left:110px;width:860px;height:132px;border-radius:66px;line-height:128px;font-size:50px;font-weight:800}
+.end .chip{display:inline-flex;align-items:center;gap:16px;height:84px;padding:0 32px;margin:0 8px;border-radius:42px;border:3px solid #efe4cc;background:rgba(255,255,255,.85);font-size:35px;font-weight:700;color:#6e5d53;white-space:nowrap}
+.end .chip::before{content:'';width:18px;height:18px;border-radius:50%;background:#ff5c35}
